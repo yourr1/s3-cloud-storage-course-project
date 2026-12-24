@@ -1,0 +1,12 @@
+# Replace these values with resources from your OpenStack stand.
+network_id          = "REPLACE_WITH_EXISTING_TENANT_NETWORK_UUID"
+image_id            = "REPLACE_WITH_UBUNTU_24_04_IMAGE_UUID"
+flavor_id           = "REPLACE_WITH_EXISTING_FLAVOR_ID"
+ssh_public_key_file = "~/.ssh/id_ed25519.pub"
+ssh_allowed_cidr    = "192.0.2.10/32" # Example address; replace with your actual source address.
+
+# Set the external network name only if this stand supports floating IPs.
+# floating_ip_pool = "public"
+
+# Keep S3 closed and use SSH tunneling by default.
+s3_allowed_cidr = null

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s3-cloud-lab"
+version = "0.1.0"
+description = "Reproducible S3 compatibility and sequential transfer experiments"
+requires-python = ">=3.11"
+dependencies = ["boto3==1.43.121", "python-dotenv==1.2.4"]
+
+[project.scripts]
+s3lab = "s3lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

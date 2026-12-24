@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "experiment": "benchmark",
+  "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+  "started_at_utc": "2026-11-18T22:07:37.698+00:00",
+  "endpoint_url": "https://storage.yandexcloud.net",
+  "bucket": "rinata-cloud-storage-2026-1119",
+  "region": "ru-central1",
+  "environment": {
+    "s3lab": "0.1.0",
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "boto3": "1.43.121",
+    "botocore": "1.43.121",
+    "addressing_style": "path",
+    "signature_version": "s3v4",
+    "sdk_total_max_attempts": 2
+  },
+  "status": "ok",
+  "cleanup": {
+    "attempted": 6,
+    "deleted": 6,
+    "errors": []
+  },
+  "parameters": {
+    "sizes_mib": [
+      1,
+      8
+    ],
+    "repeats": 3,
+    "parallelism": 1
+  },
+  "measurement": {
+    "latency": "PUT call or GET call plus full response-body read; includes SDK retries; excludes payload generation, SHA256 and cleanup.",
+    "throughput": "Total successful payload MiB divided by summed operation seconds, separately for PUT and GET.",
+    "percentiles": "Linear interpolation on observed samples; small samples are descriptive only.",
+    "cache": "Each GET immediately follows its PUT; cache effects are not controlled.",
+    "transport": "https"
+  },
+  "rows": [
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:38.201+00:00",
+      "operation": "PUT",
+      "size_bytes": 1048576,
+      "repeat": 1,
+      "duration_seconds": 0.2047857998404652,
+      "mib_per_second": 4.883151081662072,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:38.406+00:00",
+      "operation": "GET",
+      "size_bytes": 1048576,
+      "repeat": 1,
+      "duration_seconds": 2.050684600137174,
+      "mib_per_second": 0.48764202936575823,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:40.458+00:00",
+      "operation": "PUT",
+      "size_bytes": 1048576,
+      "repeat": 2,
+      "duration_seconds": 0.09351699985563755,
+      "mib_per_second": 10.693242956293538,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:40.551+00:00",
+      "operation": "GET",
+      "size_bytes": 1048576,
+      "repeat": 2,
+      "duration_seconds": 0.4645165998954326,
+      "mib_per_second": 2.1527755955871335,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:41.017+00:00",
+      "operation": "PUT",
+      "size_bytes": 1048576,
+      "repeat": 3,
+      "duration_seconds": 0.0954093998298049,
+      "mib_per_second": 10.481147578580726,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:41.113+00:00",
+      "operation": "GET",
+      "size_bytes": 1048576,
+      "repeat": 3,
+      "duration_seconds": 0.3859031000174582,
+      "mib_per_second": 2.5913240913451077,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:41.509+00:00",
+      "operation": "PUT",
+      "size_bytes": 8388608,
+      "repeat": 1,
+      "duration_seconds": 0.4832067999523133,
+      "mib_per_second": 16.556058401474285,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:41.993+00:00",
+      "operation": "GET",
+      "size_bytes": 8388608,
+      "repeat": 1,
+      "duration_seconds": 1.7617371999658644,
+      "mib_per_second": 4.540972399376598,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:43.761+00:00",
+      "operation": "PUT",
+      "size_bytes": 8388608,
+      "repeat": 2,
+      "duration_seconds": 0.3547133000101894,
+      "mib_per_second": 22.55342554048634,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:44.116+00:00",
+      "operation": "GET",
+      "size_bytes": 8388608,
+      "repeat": 2,
+      "duration_seconds": 1.8864437998272479,
+      "mib_per_second": 4.240783637833581,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:46.009+00:00",
+      "operation": "PUT",
+      "size_bytes": 8388608,
+      "repeat": 3,
+      "duration_seconds": 0.4945682999677956,
+      "mib_per_second": 16.175723354127083,
+      "sha256_verified": null,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    },
+    {
+      "run_id": "a234307e-1ef7-4a26-a7c3-4d1f6cb500fd",
+      "started_at_utc": "2026-11-18T22:07:46.504+00:00",
+      "operation": "GET",
+      "size_bytes": 8388608,
+      "repeat": 3,
+      "duration_seconds": 3.371068000094965,
+      "mib_per_second": 2.373135160659659,
+      "sha256_verified": true,
+      "status": "ok",
+      "sdk_retry_attempts": 0,
+      "error_type": null,
+      "error_code": null
+    }
+  ],
+  "summary": [
+    {
+      "size_bytes": 1048576,
+      "operation": "GET",
+      "samples": 3,
+      "latency_ms_mean": 967.034766683355,
+      "latency_ms_p50": 464.5165998954326,
+      "latency_ms_p95": 1892.0678001129997,
+      "aggregate_mib_per_second": 1.0340889846491312
+    },
+    {
+      "size_bytes": 1048576,
+      "operation": "PUT",
+      "samples": 3,
+      "latency_ms_mean": 131.23739984196922,
+      "latency_ms_p50": 95.4093998298049,
+      "latency_ms_p95": 193.84815983939916,
+      "aggregate_mib_per_second": 7.619779127018363
+    },
+    {
+      "size_bytes": 8388608,
+      "operation": "GET",
+      "samples": 3,
+      "latency_ms_mean": 2339.749666629359,
+      "latency_ms_p50": 1886.4437998272479,
+      "latency_ms_p95": 3222.6055800681934,
+      "aggregate_mib_per_second": 3.419169201773962
+    },
+    {
+      "size_bytes": 8388608,
+      "operation": "PUT",
+      "samples": 3,
+      "latency_ms_mean": 444.1627999767661,
+      "latency_ms_p50": 483.2067999523133,
+      "latency_ms_p95": 493.4321499662474,
+      "aggregate_mib_per_second": 18.011413833888103
+    }
+  ],
+  "finished_at_utc": "2026-11-18T22:07:50.224+00:00"
+}

@@ -1,0 +1,13 @@
+terraform {
+  required_version = ">= 1.6.0, < 2.0.0"
+
+  required_providers {
+    openstack = {
+      source  = "terraform-provider-openstack/openstack"
+      version = "3.4.0"
+    }
+  }
+}
+
+# Credentials come from OS_* environment variables or OS_CLOUD/clouds.yaml.
+provider "openstack" {}

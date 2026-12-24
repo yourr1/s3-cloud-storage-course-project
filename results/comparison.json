@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "summary": [
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 1.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 306.44698670754826,
+      "latency_ms_p50": 181.32410012185574,
+      "latency_ms_p95": 839.9124300340178,
+      "aggregate_mib_per_second": 3.263207156134743
+    },
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 1.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 950.1860933688779,
+      "latency_ms_p50": 970.7895000465214,
+      "latency_ms_p95": 1240.4800300253553,
+      "aggregate_mib_per_second": 1.0524254216924047
+    },
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 8.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 961.2857200205326,
+      "latency_ms_p50": 889.1362999565899,
+      "latency_ms_p95": 1395.8014300325883,
+      "aggregate_mib_per_second": 8.322187496792445
+    },
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 8.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 4207.426519986863,
+      "latency_ms_p50": 4196.178199956194,
+      "latency_ms_p95": 4911.36692003347,
+      "aggregate_mib_per_second": 1.9013998134006578
+    },
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 32.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 3117.1382133228085,
+      "latency_ms_p50": 3096.800100058317,
+      "latency_ms_p95": 3368.0830300319935,
+      "aggregate_mib_per_second": 10.26582647610246
+    },
+    {
+      "provider": "openstack",
+      "runs": 3,
+      "size_mib": 32.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 15561.733146679277,
+      "latency_ms_p50": 14648.632500087842,
+      "latency_ms_p95": 17355.48496011179,
+      "aggregate_mib_per_second": 2.0563262265442774
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 1.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 194.74790000046295,
+      "latency_ms_p50": 97.51729993149638,
+      "latency_ms_p95": 532.0771799189969,
+      "aggregate_mib_per_second": 5.134843559276495
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 1.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 263.2983133352051,
+      "latency_ms_p50": 318.33550008013844,
+      "latency_ms_p95": 348.5202700132504,
+      "aggregate_mib_per_second": 3.797973436794864
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 8.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 501.1779467264811,
+      "latency_ms_p50": 419.35979994013906,
+      "latency_ms_p95": 811.4048200892285,
+      "aggregate_mib_per_second": 15.962394299775557
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 8.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 1547.6065666725237,
+      "latency_ms_p50": 1985.264000017196,
+      "latency_ms_p95": 2233.656780072488,
+      "aggregate_mib_per_second": 5.169272457405393
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 32.0,
+      "operation": "GET",
+      "samples": 15,
+      "latency_ms_mean": 991.1495799974849,
+      "latency_ms_p50": 934.8494000732899,
+      "latency_ms_p95": 1322.619970096275,
+      "aggregate_mib_per_second": 32.285742380157394
+    },
+    {
+      "provider": "yandex",
+      "runs": 3,
+      "size_mib": 32.0,
+      "operation": "PUT",
+      "samples": 15,
+      "latency_ms_mean": 5745.226880023256,
+      "latency_ms_p50": 7747.4756999872625,
+      "latency_ms_p95": 8210.796339972876,
+      "aggregate_mib_per_second": 5.5698409598526535
+    }
+  ]
+}

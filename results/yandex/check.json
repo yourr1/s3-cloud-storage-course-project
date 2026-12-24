@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "experiment": "check",
+  "run_id": "a4dbe205-9cd5-4405-9555-1b5c317a4978",
+  "started_at_utc": "2026-11-18T22:07:06.862+00:00",
+  "endpoint_url": "https://storage.yandexcloud.net",
+  "bucket": "rinata-cloud-storage-2026-1119",
+  "region": "ru-central1",
+  "environment": {
+    "s3lab": "0.1.0",
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "boto3": "1.43.121",
+    "botocore": "1.43.121",
+    "addressing_style": "path",
+    "signature_version": "s3v4",
+    "sdk_total_max_attempts": 2
+  },
+  "status": "ok",
+  "cleanup": {
+    "attempted": 1,
+    "deleted": 1,
+    "errors": []
+  },
+  "checks": [
+    {
+      "name": "bucket_access",
+      "passed": true
+    },
+    {
+      "name": "put_object",
+      "passed": true
+    },
+    {
+      "name": "head_object",
+      "passed": true,
+      "content_length": 1024
+    },
+    {
+      "name": "get_sha256",
+      "passed": true,
+      "size_bytes": 1024,
+      "sha256": "1e20192a4573c9ccde25c593064ac63ffe85837abadfe6b8c9e5e91e058d4cc0"
+    },
+    {
+      "name": "list_object_prefix",
+      "passed": true
+    },
+    {
+      "name": "anonymous_get_denied",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "name": "presigned_get_sha256",
+      "passed": true,
+      "http_status": 200,
+      "size_bytes": 1024
+    },
+    {
+      "name": "delete_object_confirmed",
+      "passed": true,
+      "http_status": 404
+    }
+  ],
+  "created_bucket": false,
+  "presigned_url_expiry_seconds": 60,
+  "expiry_test": "Expiry is configured; expiration over time is not tested.",
+  "finished_at_utc": "2026-11-18T22:07:08.084+00:00"
+}

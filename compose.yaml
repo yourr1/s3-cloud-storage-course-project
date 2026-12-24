@@ -1,0 +1,43 @@
+name: s3-cloud-lab
+
+services:
+  seaweedfs:
+    # Release tag and immutable multi-platform digest, verified 2026-10-17.
+    image: chrislusf/seaweedfs:4.48@sha256:4e61d15fd35994cb1e43e1e553dff106794841fd9a99ade2fc8c8bfce4d7872d
+    command:
+      - mini
+      - -dir=/data
+      - -ip=seaweedfs
+      - -ip.bind=0.0.0.0
+      - -webdav=false
+      - -admin.ui=false
+      - -s3.port=8333
+      - -s3.port.iceberg=0
+      - -s3.port.lance=0
+      - -s3.allowDeleteBucketNotEmpty=false
+      - -s3.autoCreateBucket=false
+    environment:
+      AWS_ACCESS_KEY_ID: ${SEAWEED_ACCESS_KEY:?Run the local environment setup first}
+      AWS_SECRET_ACCESS_KEY: ${SEAWEED_SECRET_KEY:?Run the local environment setup first}
+      S3_BUCKET: ${SEAWEED_BUCKET:-cloud-lab}
+    ports:
+      - "${S3_BIND_ADDRESS:-127.0.0.1}:${S3_PORT:-8333}:8333"
+    volumes:
+      - seaweed-data:/data
+    restart: unless-stopped
+    stop_grace_period: 30s
+    healthcheck:
+      # An unsigned S3 request must be denied after credential initialization.
+      test: ["CMD-SHELL", "wget -S -O /dev/null http://127.0.0.1:8333/ 2>&1 | grep -q '403 Forbidden'"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  seaweed-data:
