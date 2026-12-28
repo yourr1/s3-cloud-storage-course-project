@@ -11,7 +11,7 @@
 ## Материалы
 
 - [Отчет в PDF](output/pdf/Отчет_объектные_хранилища_Рината_Попова.pdf) и [исходник LaTeX](report/main.tex).
-- [Презентация СПбПУ).
+- [Презентация](artifacts/final/Презентация_Объектные_хранилища.pptx).
 - [Код S3-клиента](src/s3lab), [Docker Compose](compose.yaml), [шаблоны OpenStack](infra/openstack) и [скрипты](scripts) для повторения результата.
 - [Исходные результаты двух стендов](results) и [пошаговый алгоритм](docs/ALGORITHM.md).
 
